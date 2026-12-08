@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hand-detection"
+version = "1.0.0"
+description = "Lightweight hand-only detector: reads hand photos from a dataset, detects fingers/poses with OpenCV, saves results to files"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+    "numpy==1.26.4",
+    "opencv-python-headless==4.11.0.86",
+]
+
+[project.optional-dependencies]
+# Optional heavy mode: 21-landmark hand skeleton + named gestures.
+vision = ["mediapipe==0.10.20"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

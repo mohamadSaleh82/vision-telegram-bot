@@ -1,0 +1,6 @@
+numpy==1.26.4
+opencv-python-headless==4.11.0.86
+# NOTE: mediapipe is intentionally NOT here — it pulls jax/matplotlib and
+# hundreds of MB. The default pipeline is pure OpenCV (light).
+# For the accurate 21-landmark mode install the project with its extra:
+#   pip install -e ".[vision]"

@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+output/
+*.jpg
+*.png
+.DS_Store
+.idea/
+.vscode/
+.github/
