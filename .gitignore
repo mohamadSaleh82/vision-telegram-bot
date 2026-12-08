@@ -3,8 +3,6 @@ __pycache__/
 *.egg-info/
 .env
 output/
-*.jpg
-*.png
 .DS_Store
 .idea/
 .vscode/
